@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: #f4d6ce;
+  color: black;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@theme {
+  --color-button: #ba7576;
+  --color-buttonhover: #610507;
+}
